@@ -10,6 +10,7 @@ function App() {
   return (
     <>
       <h1>ismail</h1>
+      <p style={{ color: "red" }}>This is My Name..</p>
     </>
   );
 }
